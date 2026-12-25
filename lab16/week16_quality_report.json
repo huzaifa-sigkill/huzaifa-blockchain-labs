@@ -1,0 +1,37 @@
+{
+  "project": "../lab15/solution.py",
+  "automated_checks": [
+    {
+      "check": "built-in demo",
+      "passed": true,
+      "evidence": "PASS:"
+    },
+    {
+      "check": "issuer decision",
+      "passed": true,
+      "evidence": "ISSUED STATUS: ISSUED"
+    },
+    {
+      "check": "revocation",
+      "passed": true,
+      "evidence": "REVOKED STATUS: REVOKED"
+    },
+    {
+      "check": "tamper detection",
+      "passed": true,
+      "evidence": "AFTER TAMPERING: (False,"
+    },
+    {
+      "check": "unknown certificate",
+      "passed": true,
+      "evidence": "NOT FOUND"
+    }
+  ],
+  "manual_review_required": [
+    "real identity verification",
+    "privacy",
+    "stakeholder requirements",
+    "design justification",
+    "accessibility"
+  ]
+}

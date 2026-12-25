@@ -1,0 +1,15 @@
+$ openssl version
+OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)
+$ python3 solution.py
+ORIGINAL MESSAGE: University issued certificate C-777
+VALID SIGNATURE: Verified OK
+CHANGED MESSAGE VERIFICATION: Verification failure
+PASS: a real cryptographic signature verified; editing the message broke it.
+Keys were temporary. For real keys, use appropriate key management; NEVER share a private key.
+$ python3 solution.py --message "College-A issued MOCK-2026-005"
+ORIGINAL MESSAGE: College-A issued MOCK-2026-005
+VALID SIGNATURE: Verified OK
+CHANGED MESSAGE VERIFICATION: Verification failure
+PASS: a real cryptographic signature verified; editing the message broke it.
+Keys were temporary. For real keys, use appropriate key management; NEVER share a private key.
+$ python3 -m py_compile solution.py

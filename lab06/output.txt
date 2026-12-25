@@ -1,0 +1,25 @@
+$ python3 solution.py
+Amina  stake= 50 expected= 45.5% observed= 45.6%
+Bilal  stake= 30 expected= 27.3% observed= 28.4%
+Chen   stake= 20 expected= 18.2% observed= 16.2%
+Dalia  stake= 10 expected=  9.1% observed=  9.8%
+EXPECTED SHARE SUM: 110 stake units
+PASS: stake-weighted selection and optional penalty modeled.
+CAUTION: validator selection in real chains depends on protocol and many additional checks.
+$ python3 solution.py --rounds 10000
+Amina  stake= 50 expected= 45.5% observed= 46.5%
+Bilal  stake= 30 expected= 27.3% observed= 27.2%
+Chen   stake= 20 expected= 18.2% observed= 17.5%
+Dalia  stake= 10 expected=  9.1% observed=  8.9%
+EXPECTED SHARE SUM: 110 stake units
+PASS: stake-weighted selection and optional penalty modeled.
+CAUTION: validator selection in real chains depends on protocol and many additional checks.
+$ python3 solution.py --slash
+DEMO: validator Amina violated toy rules: 20 units slashed
+Amina  stake= 30 expected= 33.3% observed= 32.8%
+Bilal  stake= 30 expected= 33.3% observed= 35.5%
+Chen   stake= 20 expected= 22.2% observed= 20.3%
+Dalia  stake= 10 expected= 11.1% observed= 11.4%
+EXPECTED SHARE SUM: 90 stake units
+PASS: stake-weighted selection and optional penalty modeled.
+CAUTION: validator selection in real chains depends on protocol and many additional checks.

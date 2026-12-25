@@ -1,0 +1,8 @@
+$ python3 solution.py
+UNSAFE ledger after duplicate instruction: {'Alice': 20, 'Bob': 80}
+REPLAY REJECTED: nonce rejected
+SAFER ledger after duplicate instruction: {'Alice': 60, 'Bob': 40}
+UNKNOWN RECIPIENT REJECTED: unknown account rejected
+PASS: a nonce stopped accidental/malicious replay in this toy model.
+LIMITATION: real security additionally needs signatures, chain IDs, validation and operational controls.
+$ python3 -m py_compile solution.py

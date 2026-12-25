@@ -1,0 +1,10 @@
+$ python3 solution.py
+ON-LEDGER (demo): {'DEMO-001': {'commitment': 'dd4f77265f84bba459be434769ea10a88be7e752e31d5701b649db759699f551', 'revoked': False, 'issuer': 'College-A'}}
+OFF-LEDGER: credential content kept separate
+VALID original? True
+VALID forged? False
+VALID date-forged? False
+VALID after revocation? False
+PASS: integrity check and revocation state demonstrated.
+CAUTION: issuer authorization, real signatures, privacy and governance require separate design.
+$ python3 -m py_compile solution.py

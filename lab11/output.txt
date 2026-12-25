@@ -1,0 +1,10 @@
+$ python3 solution.py
+BITCOIN-LIKE: source UTXO = 1000 units; extended amount=700 fee=50
+Outputs: {'tx1:0': UTXO(id='tx1:0', owner='Bob', value=700), 'tx1:1': UTXO(id='tx1:1', owner='Alice', value=250)} fee=50 change= 250
+REJECTED DOUBLE-SPEND: input already spent or not found
+ETHEREUM-LIKE: account balances before: {'Alice': {'balance': 1000, 'nonce': 0}, 'Bob': {'balance': 0, 'nonce': 0}}
+Balances after: {'Alice': {'balance': 290, 'nonce': 1}, 'Bob': {'balance': 700, 'nonce': 0}} (10-unit illustrative fee)
+REJECTED ACCOUNT REPLAY: wrong nonce or replay
+PASS: UTXO ownership, account nonce and toy fees demonstrated.
+WARNING: units, actual Ethereum gas calculation and signatures are simplified.
+$ python3 -m py_compile solution.py

@@ -1,0 +1,30 @@
+$ python3 solution.py --network public
+network=public     actor=Alice      action=submit  -> ALLOW
+network=public     actor=Bob        action=approve -> DENY
+network=public     actor=Registrar  action=submit  -> ALLOW
+network=public     actor=Employer   action=approve -> DENY
+network=public     actor=Auditor    action=read    -> ALLOW
+network=public     actor=Auditor    action=submit  -> DENY
+network=public     actor=Auditor    action=approve -> DENY
+PASS: explicit identity, roles and permission checks illustrated.
+NOTE: open membership, transaction visibility and actual validator governance are separate questions.
+$ python3 solution.py --network private
+network=private    actor=Alice      action=submit  -> DENY
+network=private    actor=Bob        action=approve -> DENY
+network=private    actor=Registrar  action=submit  -> ALLOW
+network=private    actor=Employer   action=approve -> DENY
+network=private    actor=Auditor    action=read    -> ALLOW
+network=private    actor=Auditor    action=submit  -> DENY
+network=private    actor=Auditor    action=approve -> DENY
+PASS: explicit identity, roles and permission checks illustrated.
+NOTE: open membership, transaction visibility and actual validator governance are separate questions.
+$ python3 solution.py --network consortium
+network=consortium actor=Alice      action=submit  -> DENY
+network=consortium actor=Bob        action=approve -> DENY
+network=consortium actor=Registrar  action=submit  -> ALLOW
+network=consortium actor=Employer   action=approve -> ALLOW
+network=consortium actor=Auditor    action=read    -> ALLOW
+network=consortium actor=Auditor    action=submit  -> DENY
+network=consortium actor=Auditor    action=approve -> DENY
+PASS: explicit identity, roles and permission checks illustrated.
+NOTE: open membership, transaction visibility and actual validator governance are separate questions.

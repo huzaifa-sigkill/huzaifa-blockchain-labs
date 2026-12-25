@@ -1,0 +1,94 @@
+$ python3 solution.py --project ../lab15/solution.py
+PASS: built-in demo
+PASS: issuer decision
+PASS: revocation
+PASS: tamper detection
+PASS: unknown certificate
+REPORT: week16_quality_report.json
+AUTOMATED PASS RATE: 5 / 5
+PASS: educational project checks passed; manual rubric review still required.
+$ cat week16_quality_report.json
+{
+  "project": "../lab15/solution.py",
+  "automated_checks": [
+    {
+      "check": "built-in demo",
+      "passed": true,
+      "evidence": "PASS:"
+    },
+    {
+      "check": "issuer decision",
+      "passed": true,
+      "evidence": "ISSUED STATUS: ISSUED"
+    },
+    {
+      "check": "revocation",
+      "passed": true,
+      "evidence": "REVOKED STATUS: REVOKED"
+    },
+    {
+      "check": "tamper detection",
+      "passed": true,
+      "evidence": "AFTER TAMPERING: (False,"
+    },
+    {
+      "check": "unknown certificate",
+      "passed": true,
+      "evidence": "NOT FOUND"
+    }
+  ],
+  "manual_review_required": [
+    "real identity verification",
+    "privacy",
+    "stakeholder requirements",
+    "design justification",
+    "accessibility"
+  ]
+}
+$ python3 solution.py --project ../lab15/solution.py --report final_quality.json
+PASS: built-in demo
+PASS: issuer decision
+PASS: revocation
+PASS: tamper detection
+PASS: unknown certificate
+REPORT: final_quality.json
+AUTOMATED PASS RATE: 5 / 5
+PASS: educational project checks passed; manual rubric review still required.
+$ python3 -m json.tool final_quality.json | head -n 65
+{
+    "project": "../lab15/solution.py",
+    "automated_checks": [
+        {
+            "check": "built-in demo",
+            "passed": true,
+            "evidence": "PASS:"
+        },
+        {
+            "check": "issuer decision",
+            "passed": true,
+            "evidence": "ISSUED STATUS: ISSUED"
+        },
+        {
+            "check": "revocation",
+            "passed": true,
+            "evidence": "REVOKED STATUS: REVOKED"
+        },
+        {
+            "check": "tamper detection",
+            "passed": true,
+            "evidence": "AFTER TAMPERING: (False,"
+        },
+        {
+            "check": "unknown certificate",
+            "passed": true,
+            "evidence": "NOT FOUND"
+        }
+    ],
+    "manual_review_required": [
+        "real identity verification",
+        "privacy",
+        "stakeholder requirements",
+        "design justification",
+        "accessibility"
+    ]
+}

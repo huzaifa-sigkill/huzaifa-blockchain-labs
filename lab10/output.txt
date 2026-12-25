@@ -1,0 +1,13 @@
+$ python3 solution.py
+REJECTED Early release : Release needs funded contract, buyer approval and delivery
+REJECTED Seller tries to fund : Only buyer may deposit exact price before funding
+AFTER DEPOSIT: Escrow(buyer='Alice', seller='Bob', price=150, state='FUNDED', escrowed=150)
+REJECTED without delivery: Release needs funded contract, buyer approval and delivery
+AFTER RELEASE: Escrow(buyer='Alice', seller='Bob', price=150, state='RELEASED', escrowed=150) paid= 150
+REJECTED replay: Release needs funded contract, buyer approval and delivery
+REJECTED unilateral refund: Refund requires FUNDED state and both parties consent
+AFTER MUTUALLY AGREED REFUND: Escrow(buyer='Alice', seller='Bob', price=150, state='REFUNDED', escrowed=0) refunded= 150
+REJECTED repeat refund: Refund requires FUNDED state and both parties consent
+PASS: state transitions and authorization checks enforced.
+NOTE: no real blockchain, funds, oracle, EVM or Solidity is involved.
+$ python3 -m py_compile solution.py

@@ -1,0 +1,24 @@
+{
+  "issuer": "Demo-Registrar",
+  "blocks": [
+    {
+      "height": 0,
+      "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "event": {
+        "action": "ISSUE",
+        "id": "DEMO-101"
+      },
+      "hash": "df1166b0413b864169eef88bdf8d0c991538f984046a1e5d737cf37acb5e1573"
+    },
+    {
+      "height": 1,
+      "previous_hash": "df1166b0413b864169eef88bdf8d0c991538f984046a1e5d737cf37acb5e1573",
+      "event": {
+        "action": "REVOKE",
+        "id": "DEMO-101",
+        "reason": "Sample administrative correction"
+      },
+      "hash": "b0f540254232fdca04863880dea56a1029dd6749503bd94e8e5ffb227983de38"
+    }
+  ]
+}
