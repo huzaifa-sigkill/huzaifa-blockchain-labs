@@ -130,6 +130,12 @@ $ python3 -m json.tool final_quality.json | head -n 65
 }
 ```
 
+## Kali Linux screenshots
+
+Entering the `solution.py` code in the Kali terminal:
+
+![Lab 16 Kali screenshot 1](kali_screenshot_1.png)
+
 ## Viva
 
 **Q1. What do the automatic checks cover least?**

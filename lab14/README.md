@@ -43,6 +43,12 @@ CAUTION: issuer authorization, real signatures, privacy and governance require s
 $ python3 -m py_compile solution.py
 ```
 
+## Kali Linux screenshots
+
+Entering the `solution.py` code in the Kali terminal:
+
+![Lab 14 Kali screenshot 1](kali_screenshot_1.png)
+
 ## Viva
 
 **Q1. Does a matching commitment prove who issued the certificate?**
