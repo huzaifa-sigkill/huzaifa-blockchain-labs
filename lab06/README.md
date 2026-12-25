@@ -60,6 +60,16 @@ PASS: stake-weighted selection and optional penalty modeled.
 CAUTION: validator selection in real chains depends on protocol and many additional checks.
 ```
 
+## Kali Linux screenshots
+
+Creating `solution.py` and the first runs:
+
+![Lab 06 code and first runs on Kali](kali_screenshot_1.png)
+
+All three runs, including `--slash`:
+
+![Lab 06 complete output on Kali](kali_screenshot_2.png)
+
 ## Viva
 
 **Q1. What do validators do besides being selected?**
