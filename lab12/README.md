@@ -49,6 +49,12 @@ LIMITATION: real security additionally needs signatures, chain IDs, validation a
 $ python3 -m py_compile solution.py
 ```
 
+## Kali Linux screenshots
+
+Code and program output:
+
+![Lab 12 Kali screenshot 1](kali_screenshot_1.png)
+
 ## Viva
 
 **Q1. Does a nonce prove who sent the request?**

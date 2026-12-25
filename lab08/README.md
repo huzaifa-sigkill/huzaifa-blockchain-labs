@@ -64,6 +64,16 @@ OK
 $ python3 -m py_compile solution.py
 ```
 
+## Kali Linux screenshots
+
+Creating `solution.py` with the six tests:
+
+![Lab 08 Kali screenshot 1](kali_screenshot_1.png)
+
+Test results:
+
+![Lab 08 Kali screenshot 2](kali_screenshot_2.png)
+
 ## Viva
 
 **Q1. Why include tests that use bad data?**

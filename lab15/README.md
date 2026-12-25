@@ -86,6 +86,12 @@ $ python3 -m json.tool class_ledger.json | head -n 45
 }
 ```
 
+## Kali Linux screenshots
+
+All ledger commands and the saved JSON file:
+
+![Lab 15 Kali screenshot 1](kali_screenshot_1.png)
+
 ## Viva
 
 **Q1. Could the owner of the file rewrite the history?**

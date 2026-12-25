@@ -59,6 +59,16 @@ NOTE: no real blockchain, funds, oracle, EVM or Solidity is involved.
 $ python3 -m py_compile solution.py
 ```
 
+## Kali Linux screenshots
+
+Creating `solution.py`:
+
+![Lab 10 Kali screenshot 1](kali_screenshot_1.png)
+
+Program output:
+
+![Lab 10 Kali screenshot 2](kali_screenshot_2.png)
+
 ## Viva
 
 **Q1. What would be different on a real blockchain?**

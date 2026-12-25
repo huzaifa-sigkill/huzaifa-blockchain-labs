@@ -69,6 +69,16 @@ PASS: explicit identity, roles and permission checks illustrated.
 NOTE: open membership, transaction visibility and actual validator governance are separate questions.
 ```
 
+## Kali Linux screenshots
+
+Creating `solution.py` and the first runs:
+
+![Lab 07 Kali screenshot 1](kali_screenshot_1.png)
+
+Complete output for all three networks:
+
+![Lab 07 Kali screenshot 2](kali_screenshot_2.png)
+
 ## Viva
 
 **Q1. Can anyone write anything on a public chain?**

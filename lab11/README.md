@@ -47,6 +47,12 @@ WARNING: units, actual Ethereum gas calculation and signatures are simplified.
 $ python3 -m py_compile solution.py
 ```
 
+## Kali Linux screenshots
+
+Code and program output:
+
+![Lab 11 Kali screenshot 1](kali_screenshot_1.png)
+
 ## Viva
 
 **Q1. What is a UTXO?**

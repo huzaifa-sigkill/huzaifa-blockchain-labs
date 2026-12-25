@@ -48,6 +48,12 @@ Keys were temporary. For real keys, use appropriate key management; NEVER share 
 $ python3 -m py_compile solution.py
 ```
 
+## Kali Linux screenshots
+
+Code and output (the last two lines of the second run are below the visible area):
+
+![Lab 09 Kali screenshot 1](kali_screenshot_1.png)
+
 ## Viva
 
 **Q1. Can the public key create a signature?**
